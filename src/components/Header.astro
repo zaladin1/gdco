@@ -1,105 +1,90 @@
-<!-- Main Header -->
-<header id="main-header" class="fixed top-0 left-0 w-full z-[100] transition-colors duration-500 bg-[#CEE7F6]">
-  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex justify-between items-center w-full">
-    <a href="/" class="block">
-      <!-- Replaced with a placeholder text if image is missing, keeping your original img tag -->
-      <img src="/logo.png" alt="GD & Co Logo" class="h-10 w-auto" />
+<!-- Main Header (matches Figma 2163:8 white bar + bottom rule + blue circular menu button) -->
+<header id="main-header" class="fixed top-0 left-0 w-full z-[100] bg-white/95 backdrop-blur-sm border-b border-[#d9d9d9] transition-colors duration-300">
+  <div class="max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-[96px] h-[84px] lg:h-[112px] flex justify-between items-center w-full">
+    <a href="/" class="block shrink-0" aria-label="GD & Co. Home">
+      <img src="/logo.png" alt="GD & Co. Lawyers and Notaries" class="h-10 sm:h-12 lg:h-[58px] w-auto object-contain" />
     </a>
-    <!-- Added ID "menu-open-btn" to target it in JS -->
-    <button id="menu-open-btn" class="p-3 bg-[#2d3a4b] text-white rounded-full flex items-center justify-center hover:bg-gray-700 transition-colors">
-      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+    <button
+      id="menu-open-btn"
+      type="button"
+      aria-label="Open navigation menu"
+      aria-expanded="false"
+      aria-controls="side-menu"
+      class="w-12 h-12 lg:w-[68px] lg:h-[68px] bg-[#2a6b9a] text-white rounded-full flex items-center justify-center hover:bg-[#1f547a] transition-colors shadow-sm cursor-pointer"
+    >
+      <svg class="w-6 h-6 lg:w-7 lg:h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+      </svg>
     </button>
   </div>
 </header>
 
-<!-- Dark Background Overlay (Hidden by default) -->
+<!-- Dark Background Overlay -->
 <div id="menu-backdrop" class="fixed inset-0 bg-black/50 z-[150] hidden opacity-0 transition-opacity duration-300 cursor-pointer"></div>
 
 <!-- Slide-out Right Menu Panel -->
-<!-- Uses max-w-[385px] to match your screenshot bounds exactly while staying mobile responsive -->
-<div id="side-menu" class="fixed top-0 right-0 h-full w-full max-w-[385px] bg-[#EECEC6] z-[200] transform translate-x-full transition-transform duration-300 ease-in-out shadow-2xl flex flex-col">
-  
-  <!-- Top bar with Close 'X' Button -->
+<div
+  id="side-menu"
+  role="dialog"
+  aria-modal="true"
+  aria-label="Site navigation"
+  class="fixed top-0 right-0 h-full w-full max-w-[385px] bg-[#FFE0D8] z-[200] transform translate-x-full transition-transform duration-300 ease-in-out shadow-2xl flex flex-col"
+>
   <div class="flex justify-end px-6 py-8">
-    <button id="menu-close-btn" class="text-gray-800 hover:text-black transition-colors">
-      <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 18L18 6M6 6l12 12"></path></svg>
+    <button id="menu-close-btn" type="button" aria-label="Close navigation menu" class="text-[#0c2340] hover:text-[#2a6b9a] transition-colors cursor-pointer">
+      <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 18L18 6M6 6l12 12"></path>
+      </svg>
     </button>
   </div>
 
-  <!-- Navigation Links -->
   <nav class="flex flex-col items-center justify-center flex-grow pb-20 space-y-6">
-    <a href="#" class="text-gray-800 hover:text-black text-lg transition-colors">For Business</a>
-    <a href="/personal" class="text-gray-800 hover:text-black text-lg transition-colors">For Personal</a>
-    <a href="#" class="text-gray-800 hover:text-black text-lg transition-colors">Sectors</a>
-    <a href="#" class="text-gray-800 hover:text-black text-lg transition-colors">News & Publication</a>
-    <a href="#" class="text-gray-800 hover:text-black text-lg transition-colors">Become a Client</a>
-    <a href="#" class="text-gray-800 hover:text-black text-lg transition-colors">Contact Us</a>
-    <a href="#" class="text-gray-800 hover:text-black text-lg transition-colors">About Us</a>
-    <a href="#" class="text-gray-800 hover:text-black text-lg transition-colors">Our Staff</a>
+    <a href="/" class="text-[#0c2340] hover:text-[#2a6b9a] text-xl font-medium transition-colors">Home</a>
+    <a href="/#services" class="text-[#0c2340] hover:text-[#2a6b9a] text-xl font-medium transition-colors">For Business</a>
+    <a href="/personal" class="text-[#0c2340] hover:text-[#2a6b9a] text-xl font-medium transition-colors">For Personal</a>
+    <a href="/#services" class="text-[#0c2340] hover:text-[#2a6b9a] text-xl font-medium transition-colors">Sectors</a>
+    <a href="/#about" class="text-[#0c2340] hover:text-[#2a6b9a] text-xl font-medium transition-colors">About Us</a>
+    <a href="/#contact" class="text-[#0c2340] hover:text-[#2a6b9a] text-xl font-medium transition-colors">Become a Client</a>
+    <a href="/#contact" class="text-[#0c2340] hover:text-[#2a6b9a] text-xl font-medium transition-colors">Contact Us</a>
+    <a href="/#about" class="text-[#0c2340] hover:text-[#2a6b9a] text-xl font-medium transition-colors">Our Staff</a>
   </nav>
 </div>
 
 <script>
-  // --- EXISTING SCROLL LOGIC ---
-  const header = document.getElementById('main-header');
-  const trigger = document.getElementById('section-trigger');
-
-  window.addEventListener('scroll', () => {
-    if (header && trigger) {
-      const triggerTop = trigger.getBoundingClientRect().top;
-      const headerHeight = header.offsetHeight;
-      
-      if (triggerTop <= headerHeight) {
-        header.style.backgroundColor = '#EECEC6'; // Pink
-        header.classList.add('shadow-sm');
-      } else {
-        header.style.backgroundColor = '#CEE7F6'; // Blue
-        header.classList.remove('shadow-sm');
-      }
-    }
-  });
-
-  // --- NEW MENU LOGIC ---
-  // 1. Declare the variables (Crucial for fixing "undefined" errors)
   const menuOpenBtn = document.getElementById('menu-open-btn');
   const menuCloseBtn = document.getElementById('menu-close-btn');
   const sideMenu = document.getElementById('side-menu');
   const menuBackdrop = document.getElementById('menu-backdrop');
 
   function openMenu() {
-    if (!sideMenu || !menuBackdrop) return; // Safety check
-    
-    document.body.style.overflow = 'hidden'; 
+    if (!sideMenu || !menuBackdrop) return;
+    document.body.style.overflow = 'hidden';
     sideMenu.classList.remove('translate-x-full');
-    
+    menuOpenBtn?.setAttribute('aria-expanded', 'true');
     menuBackdrop.classList.remove('hidden');
-    setTimeout(() => {
+    requestAnimationFrame(() => {
       menuBackdrop.classList.remove('opacity-0');
-    }, 10);
+    });
   }
 
   function closeMenu() {
-    if (!sideMenu || !menuBackdrop) return; // Safety check
-    
+    if (!sideMenu || !menuBackdrop) return;
     document.body.style.overflow = '';
     sideMenu.classList.add('translate-x-full');
-    
+    menuOpenBtn?.setAttribute('aria-expanded', 'false');
     menuBackdrop.classList.add('opacity-0');
     setTimeout(() => {
       menuBackdrop.classList.add('hidden');
     }, 300);
   }
 
-  // 2. Event Listeners with safety checks (Fixes the red squiggles)
-  if (menuOpenBtn) {
-    menuOpenBtn.addEventListener('click', openMenu);
-  }
-  
-  if (menuCloseBtn) {
-    menuCloseBtn.addEventListener('click', closeMenu);
-  }
-  
-  if (menuBackdrop) {
-    menuBackdrop.addEventListener('click', closeMenu);
-  }
+  menuOpenBtn?.addEventListener('click', openMenu);
+  menuCloseBtn?.addEventListener('click', closeMenu);
+  menuBackdrop?.addEventListener('click', closeMenu);
+  sideMenu?.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', closeMenu);
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeMenu();
+  });
 </script>

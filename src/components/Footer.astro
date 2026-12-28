@@ -1,58 +1,56 @@
-<!-- FOOTER SECTION -->
-<!-- INCREASED pt-32 lg:pt-48 for a much larger gap at the top -->
-<footer class="relative w-full bg-gradient-to-b from-[#FFE0D8] from-0% via-[#E4F5FF] via-15% to-[#E4F5FF] to-100% pt-32 lg:pt-48 overflow-hidden">
+<!-- FOOTER SECTION (matches Figma 2163:8 blush-to-sky gradient + 4 columns + Winnipeg cityscape) -->
+<footer class="relative w-full bg-[linear-gradient(180deg,#FFE0D8_0%,#E4F5FF_32%,#E4F5FF_100%)] pt-24 lg:pt-44 overflow-hidden">
 
-  <!-- Content Container (Text & Links) -->
-  <div class="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-[350px] sm:pb-[450px] lg:pb-[550px]">
-    
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-8">
-      
+  <div class="relative z-10 w-full max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-[166px] pb-[260px] sm:pb-[380px] lg:pb-[520px]">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-10">
+
       <!-- Column 1: Logo -->
-      <div class="flex justify-start lg:mt-2">
-        <!-- Swapped to a wider width (w-40 lg:w-48) to fit your horizontal blue logo -->
-        <img 
-          src="/logo.png" 
-          alt="GD & Co. Logo" 
-          class="w-40 lg:w-48 h-auto object-contain" 
-        />
+      <div class="flex justify-start items-start">
+        <a href="/" aria-label="GD & Co. Home">
+          <img
+            src="/logo.png"
+            alt="GD & Co. Logo"
+            class="w-36 lg:w-44 h-auto object-contain"
+          />
+        </a>
       </div>
 
       <!-- Column 2: Address & Phone -->
-      <div class="flex flex-col space-y-10">
+      <div class="flex flex-col space-y-8">
         <div>
-          <h3 class="text-2xl lg:text-3xl font-serif font-bold text-[#2a6b9a] mb-4">Address:</h3>
-          <p class="text-slate-700 font-light text-lg lg:text-xl leading-relaxed">
+          <h3 class="text-xl lg:text-[1.45rem] font-serif font-bold text-[#2a6b9a] mb-3">Address:</h3>
+          <p class="text-[#1f2f40] font-light text-base lg:text-lg leading-relaxed">
             666 Leila Avenue,<br />
             Winnipeg, MB, R2V 3N7
           </p>
         </div>
         <div>
-          <h3 class="text-2xl lg:text-3xl font-serif font-bold text-[#2a6b9a] mb-4">Phone:</h3>
-          <p class="text-slate-700 font-light text-lg lg:text-xl">
-            (204) 942-0396
+          <h3 class="text-xl lg:text-[1.45rem] font-serif font-bold text-[#2a6b9a] mb-3">Phone:</h3>
+          <p class="text-[#1f2f40] font-light text-base lg:text-lg">
+            <a href="tel:2049420396" class="hover:text-[#0c2340] transition-colors">(204) 942-0396</a>
           </p>
         </div>
       </div>
 
       <!-- Column 3: Services -->
       <div class="flex flex-col">
-        <h3 class="text-2xl lg:text-3xl font-serif font-bold text-[#2a6b9a] mb-6">Services</h3>
-        <ul class="space-y-4 text-slate-700 font-light text-lg lg:text-xl">
-          <li><a href="#" class="hover:text-[#0c2340] transition-colors">For Business</a></li>
-          <li><a href="#" class="hover:text-[#0c2340] transition-colors">For Personal</a></li>
-          <li><a href="#" class="hover:text-[#0c2340] transition-colors">Business Sectors</a></li>
-          <li><a href="#" class="hover:text-[#0c2340] transition-colors">News & Publication</a></li>
+        <h3 class="text-xl lg:text-[1.45rem] font-serif font-bold text-[#2a6b9a] mb-4">Services</h3>
+        <ul class="space-y-3 text-[#1f2f40] font-light text-base lg:text-lg">
+          <li><a href="/#services" class="hover:text-[#0c2340] transition-colors">For Business</a></li>
+          <li><a href="/personal" class="hover:text-[#0c2340] transition-colors">For Personal</a></li>
+          <li><a href="/#services" class="hover:text-[#0c2340] transition-colors">Business Sectors</a></li>
+          <li><a href="/#about" class="hover:text-[#0c2340] transition-colors">News &amp; Publication</a></li>
         </ul>
       </div>
 
       <!-- Column 4: Connect -->
       <div class="flex flex-col">
-        <h3 class="text-2xl lg:text-3xl font-serif font-bold text-[#2a6b9a] mb-6">Connect with us</h3>
-        <ul class="space-y-4 text-slate-700 font-light text-lg lg:text-xl">
-          <li><a href="#" class="hover:text-[#0c2340] transition-colors">Become a Client</a></li>
-          <li><a href="#" class="hover:text-[#0c2340] transition-colors">Contact Us</a></li>
-          <li><a href="#" class="hover:text-[#0c2340] transition-colors">About Us</a></li>
-          <li><a href="#" class="hover:text-[#0c2340] transition-colors">Our Staff</a></li>
+        <h3 class="text-xl lg:text-[1.45rem] font-serif font-bold text-[#2a6b9a] mb-4">Connect with us</h3>
+        <ul class="space-y-3 text-[#1f2f40] font-light text-base lg:text-lg">
+          <li><a href="/#contact" class="hover:text-[#0c2340] transition-colors">Become a Client</a></li>
+          <li><a href="/#contact" class="hover:text-[#0c2340] transition-colors">Contact Us</a></li>
+          <li><a href="/#about" class="hover:text-[#0c2340] transition-colors">About Us</a></li>
+          <li><a href="/#about" class="hover:text-[#0c2340] transition-colors">Our Staff</a></li>
         </ul>
       </div>
 
@@ -60,11 +58,11 @@
   </div>
 
   <!-- Cityscape Illustration -->
-  <div class="absolute bottom-0 left-0 w-full h-[350px] sm:h-[450px] lg:h-[550px] z-0 pointer-events-none flex justify-center">
-    <img 
-      src="/cityscape-illustration.png" 
-      alt="Winnipeg Cityscape" 
-      class="w-full h-full object-cover object-bottom" 
+  <div class="absolute bottom-0 left-0 w-full h-[240px] sm:h-[360px] lg:h-[500px] z-0 pointer-events-none flex justify-center">
+    <img
+      src="/cityscape-illustration.png"
+      alt="Winnipeg Cityscape"
+      class="w-full h-full object-cover object-bottom"
     />
   </div>
 
